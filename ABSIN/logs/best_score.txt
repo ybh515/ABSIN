@@ -1,0 +1,16 @@
+Dataset	Version	Test F1
+
+14lap	III		62.73%
+14res	III		72.57%
+15res	III		63.98%
+16res	III		71.05%
+
+14lap	II		60.31%
+14res	II		72.73%
+15res	II		64.66%
+16res	II		72.55%
+
+14lap	I		60.73%
+14res	I		71.39%
+15res	I		64.21%
+16res	I		72.30%

@@ -1,0 +1,33 @@
+Time in 0.285s
+
+[ all ]
+	  	P		R		F
+  PAIR  	83.54%	76.04%	80.16%
+*TRIPLET	76.68%	70.52%	73.48%
+
+
+[ one ]
+	  	P		R		F
+*TRIPLET	79.08%	74.72%	78.11%
+
+
+[ multi ]
+	  	P		R		F
+*TRIPLET	72.14%	61.45%	63.40%
+
+
+[ multi_aspect ]
+	  	P		R		F
+*TRIPLET	76.83%	71.54%	67.80%
+
+
+[ multi_opinion ]
+	  	P		R		F
+*TRIPLET	45.97%	31.58%	36.80%
+
+
+[ term ]
+	  	P		R		F
+  ATE   	81.10%	88.62%	83.92%
+  OTE   	81.56%	90.13%	86.42%
+
